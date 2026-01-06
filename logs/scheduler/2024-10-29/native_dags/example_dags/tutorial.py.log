@@ -1,0 +1,91 @@
+[2024-10-29T03:37:34.560+0000] {processor.py:186} INFO - Started process (PID=85) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:37:34.560+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2024-10-29T03:37:34.561+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:37:34.561+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:37:34.564+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:37:34.574+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:37:34.573+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2024-10-29T03:37:34.584+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:37:34.584+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2024-10-28 00:00:00+00:00, run_after=2024-10-29 00:00:00+00:00
+[2024-10-29T03:37:34.593+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.036 seconds
+[2024-10-29T03:38:27.946+0000] {processor.py:186} INFO - Started process (PID=85) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:38:27.947+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2024-10-29T03:38:27.949+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:38:27.949+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:38:27.954+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:38:27.970+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:38:27.970+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2024-10-29T03:38:27.979+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:38:27.979+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2024-10-28 00:00:00+00:00, run_after=2024-10-29 00:00:00+00:00
+[2024-10-29T03:38:27.986+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.042 seconds
+[2024-10-29T03:38:58.242+0000] {processor.py:186} INFO - Started process (PID=147) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:38:58.243+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2024-10-29T03:38:58.245+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:38:58.245+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:38:58.250+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:38:58.261+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:38:58.261+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2024-10-29T03:38:58.274+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:38:58.274+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2024-10-28 00:00:00+00:00, run_after=2024-10-29 00:00:00+00:00
+[2024-10-29T03:38:58.284+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.044 seconds
+[2024-10-29T03:39:28.717+0000] {processor.py:186} INFO - Started process (PID=209) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:39:28.718+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2024-10-29T03:39:28.719+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:39:28.719+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:39:28.723+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:39:28.733+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:39:28.732+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2024-10-29T03:39:28.744+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:39:28.744+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2024-10-28 00:00:00+00:00, run_after=2024-10-29 00:00:00+00:00
+[2024-10-29T03:39:28.751+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.037 seconds
+[2024-10-29T03:39:59.070+0000] {processor.py:186} INFO - Started process (PID=271) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:39:59.071+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2024-10-29T03:39:59.072+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:39:59.072+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:39:59.075+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:39:59.083+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:39:59.083+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2024-10-29T03:39:59.092+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:39:59.092+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2024-10-28 00:00:00+00:00, run_after=2024-10-29 00:00:00+00:00
+[2024-10-29T03:39:59.098+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.030 seconds
+[2024-10-29T03:40:30.226+0000] {processor.py:186} INFO - Started process (PID=333) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:40:30.228+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2024-10-29T03:40:30.229+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:40:30.229+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:40:30.234+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:40:30.246+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:40:30.246+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2024-10-29T03:40:30.255+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:40:30.255+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2024-10-28 00:00:00+00:00, run_after=2024-10-29 00:00:00+00:00
+[2024-10-29T03:40:30.265+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.041 seconds
+[2024-10-29T03:41:00.454+0000] {processor.py:186} INFO - Started process (PID=395) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:41:00.454+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2024-10-29T03:41:00.456+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:41:00.455+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:41:00.459+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:41:00.469+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:41:00.469+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2024-10-29T03:41:00.480+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:41:00.480+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2024-10-28 00:00:00+00:00, run_after=2024-10-29 00:00:00+00:00
+[2024-10-29T03:41:00.493+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.042 seconds
+[2024-10-29T03:41:30.533+0000] {processor.py:186} INFO - Started process (PID=457) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:41:30.536+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2024-10-29T03:41:30.537+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:41:30.537+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:41:30.541+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:41:30.550+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:41:30.550+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2024-10-29T03:41:30.560+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:41:30.560+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2024-10-28 00:00:00+00:00, run_after=2024-10-29 00:00:00+00:00
+[2024-10-29T03:41:30.567+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.037 seconds
+[2024-10-29T03:42:01.459+0000] {processor.py:186} INFO - Started process (PID=518) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:42:01.459+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2024-10-29T03:42:01.460+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:42:01.460+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:42:01.464+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:42:01.471+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:42:01.471+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2024-10-29T03:42:01.480+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:42:01.480+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2024-10-28 00:00:00+00:00, run_after=2024-10-29 00:00:00+00:00
+[2024-10-29T03:42:01.489+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.033 seconds
+[2024-10-29T03:42:32.419+0000] {processor.py:186} INFO - Started process (PID=579) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:42:32.419+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2024-10-29T03:42:32.420+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:42:32.420+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:42:32.423+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:42:32.430+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:42:32.430+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2024-10-29T03:42:32.439+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:42:32.439+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2024-10-28 00:00:00+00:00, run_after=2024-10-29 00:00:00+00:00
+[2024-10-29T03:42:32.445+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.029 seconds
+[2024-10-29T03:43:03.506+0000] {processor.py:186} INFO - Started process (PID=643) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:43:03.507+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2024-10-29T03:43:03.508+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:43:03.508+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:43:03.512+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:43:03.520+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:43:03.520+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2024-10-29T03:43:03.530+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:43:03.530+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2024-10-28 00:00:00+00:00, run_after=2024-10-29 00:00:00+00:00
+[2024-10-29T03:43:03.537+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.033 seconds
+[2024-10-29T03:43:34.499+0000] {processor.py:186} INFO - Started process (PID=705) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:43:34.502+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2024-10-29T03:43:34.503+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:43:34.503+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:43:34.507+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:43:34.516+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:43:34.516+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2024-10-29T03:43:34.525+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:43:34.525+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2024-10-28 00:00:00+00:00, run_after=2024-10-29 00:00:00+00:00
+[2024-10-29T03:43:34.533+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.036 seconds
+[2024-10-29T03:44:05.512+0000] {processor.py:186} INFO - Started process (PID=767) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:44:05.512+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2024-10-29T03:44:05.513+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:44:05.513+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:44:05.517+0000] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2024-10-29T03:44:05.526+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:44:05.526+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2024-10-29T03:44:05.537+0000] {logging_mixin.py:190} INFO - [2024-10-29T03:44:05.537+0000] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2024-10-28 00:00:00+00:00, run_after=2024-10-29 00:00:00+00:00
+[2024-10-29T03:44:05.545+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.036 seconds
